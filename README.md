@@ -58,9 +58,7 @@ Los valores faltantes y las posibles anomalías se conservaron cuando no existí
 
 ## Estructura del repositorio
 
-- `notebooks/`: notebook de exploración y preparación de datos.
+- 01_ecobici_data_exploration.ipynb : notebook de exploración y preparación de datos.
+- 01-dashboard-resumen.png / 02-dashboard-estaciones.png / 03-dashboard-caracteristicas.png / 04-dashboard-temporal.png :
+  capturas de pantalla del dashboard realizado en PowerBI
 - `README.md`: documentación del proyecto.
-
-## Estado del proyecto
-
-Proyecto de análisis exploratorio y visualización de datos en desarrollo.
