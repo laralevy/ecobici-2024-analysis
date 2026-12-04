@@ -38,6 +38,18 @@ El informe de Power BI está organizado en cuatro páginas:
 - **Características de los recorridos:** análisis según modelo de bicicleta, género registrado y duración.
 - **Patrones temporales:** distribución de los viajes por día de la semana y hora, y análisis de la duración promedio.
 
+  ### Resumen general
+![Resumen general](01-dashboard-resumen.png)
+
+### Estaciones
+![Estaciones](02-dashboard-estaciones.png)
+
+### Características de los recorridos
+![Características de los recorridos](03-dashboard-caracteristicas.png)
+
+### Patrones temporales
+![Patrones temporales](04-dashboard-temporal.png)
+
 ## Consideraciones metodológicas
 
 Se eliminó un registro duplicado exacto. Los registros con duraciones iguales a cero, superiores a 24 horas o con inconsistencias entre las fechas y la duración registrada fueron identificados para su análisis, sin eliminarlos automáticamente del conjunto de datos.
