@@ -1,2 +1,54 @@
-# ecobici-2024-analysis
-Análisis exploratorio de los viajes del sistema Ecobici de Buenos Aires durante 2024, utilizando Python y Power BI.
+# Análisis de viajes de Ecobici – Buenos Aires (2024)
+
+## Descripción del proyecto
+
+Este proyecto analiza los viajes realizados a través del sistema público de bicicletas compartidas Ecobici de la Ciudad Autónoma de Buenos Aires durante 2024.
+
+El objetivo es explorar los patrones de uso del sistema, analizar el comportamiento de los recorridos y observar la distribución de la actividad según variables temporales, estaciones, características de los viajes y tipo de bicicleta.
+
+## Herramientas utilizadas
+
+- **Python:** exploración, limpieza y preparación de los datos.
+- **Pandas y NumPy:** manipulación y análisis de datos.
+- **Matplotlib y Seaborn:** visualización exploratoria.
+- **Power BI:** construcción de un dashboard interactivo.
+
+## Fuente de datos
+
+Los datos fueron obtenidos del portal oficial de datos abiertos de la Ciudad de Buenos Aires:
+
+[Datos abiertos de Buenos Aires – Bicicletas públicas](https://data.buenosaires.gob.ar/dataset/bicicletas-publicas)
+
+El conjunto de datos contiene registros de viajes realizados durante 2024.
+
+## Proceso de trabajo
+
+1. Exploración inicial del conjunto de datos.
+2. Análisis de calidad de los datos: valores faltantes, duplicados, inconsistencias y posibles valores atípicos.
+3. Limpieza y preparación de los datos para el análisis.
+4. Creación de variables derivadas para el análisis temporal y de duración.
+5. Desarrollo de un dashboard interactivo en Power BI.
+
+## Dashboard
+
+El informe de Power BI está organizado en cuatro páginas:
+
+- **Resumen general:** indicadores principales y evolución temporal de los viajes.
+- **Estaciones:** análisis de salidas, llegadas y balance de recorridos por estación.
+- **Características de los recorridos:** análisis según modelo de bicicleta, género registrado y duración.
+- **Patrones temporales:** distribución de los viajes por día de la semana y hora, y análisis de la duración promedio.
+
+## Consideraciones metodológicas
+
+Se eliminó un registro duplicado exacto. Los registros con duraciones iguales a cero, superiores a 24 horas o con inconsistencias entre las fechas y la duración registrada fueron identificados para su análisis, sin eliminarlos automáticamente del conjunto de datos.
+
+Los valores faltantes y las posibles anomalías se conservaron cuando no existía fundamento suficiente para corregirlos o descartarlos.
+
+## Estructura del repositorio
+
+- `notebooks/`: notebook de exploración y preparación de datos.
+- `README.md`: documentación del proyecto.
+
+## Estado del proyecto
+
+Proyecto de análisis exploratorio y visualización de datos en desarrollo.
