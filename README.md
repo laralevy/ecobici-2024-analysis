@@ -29,7 +29,15 @@ El conjunto de datos contiene registros de viajes realizados durante 2024.
 4. Creación de variables derivadas para el análisis temporal y de duración.
 5. Desarrollo de un dashboard interactivo en Power BI.
 
-## Dashboard
+## Dashboard interactivo
+
+El informe completo puede descargarse desde Google Drive:
+
+[Descargar dashboard de Ecobici 2024 (.pbix)](https://drive.google.com/file/d/1CLrO0m0lv-IcylYzgjmXQM9CQP3MMawN/view?usp=drive_link)
+
+**Requisito:** para abrir e interactuar con el informe es necesario tener instalado Power BI Desktop.
+
+## Resumen dashboard
 
 El informe de Power BI está organizado en cuatro páginas:
 
